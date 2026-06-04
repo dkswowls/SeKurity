@@ -1,0 +1,13 @@
+error: could not copy "/mnt/c/WINDOWS/system32/tfhe_astar_test/target/release/build/num-traits-d3ea338e51ca3591/out/autocfg_2ae477554c27d70f_0.autocfg_2ae477554c27d70f_0.f782c0a9c9eea7b6-cgu.0.rcgu.ll" to "/mnt/c/WINDOWS/system32/tfhe_astar_test/target/release/build/num-traits-d3ea338e51ca3591/out/autocfg_2ae477554c27d70f_0.ll": Operation not permitted (os error 1)
+
+error: aborting due to 1 previous error
+
+error: could not copy "/mnt/c/WINDOWS/system32/tfhe_astar_test/target/release/build/num-traits-d3ea338e51ca3591/out/autocfg_2ae477554c27d70f_1.autocfg_2ae477554c27d70f_1.f42ac2cda0a3d462-cgu.0.rcgu.ll" to "/mnt/c/WINDOWS/system32/tfhe_astar_test/target/release/build/num-traits-d3ea338e51ca3591/out/autocfg_2ae477554c27d70f_1.ll": Operation not permitted (os error 1)
+
+error: aborting due to 1 previous error
+
+warning: autocfg could not probe for `std`
+error: could not copy "/mnt/c/WINDOWS/system32/tfhe_astar_test/target/release/build/num-traits-d3ea338e51ca3591/out/autocfg_2ae477554c27d70f_2.autocfg_2ae477554c27d70f_2.ceb0dbc087d7a829-cgu.0.rcgu.ll" to "/mnt/c/WINDOWS/system32/tfhe_astar_test/target/release/build/num-traits-d3ea338e51ca3591/out/autocfg_2ae477554c27d70f_2.ll": Operation not permitted (os error 1)
+
+error: aborting due to 1 previous error
+
